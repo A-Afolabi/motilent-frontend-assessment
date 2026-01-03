@@ -1,0 +1,57 @@
+.Sidebar {
+  width: 240px;
+  height: 100%;
+  box-sizing: border-box;
+  padding:12px;
+  background: #222;
+  color: #fff;
+  transition: width 0.2s ease;
+}
+
+.Sidebar-collapsed {
+  width: 72px
+}
+
+.Sidebar_header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px
+}
+
+.Sidebar_toggle {
+  cursor: pointer;
+}
+
+.Sidebar_panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px
+}
+
+.Sidebar_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px
+}
+
+.Sidebar_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px
+}
+
+.Sidebar_label {
+  font-size: 14px;
+}
+
+.Sidebar_input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+}
+
+.Sidebar_hint {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.85;
+}
