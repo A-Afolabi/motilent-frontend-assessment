@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import "./App.scss";
 import { Sidebar } from "./components/Sidebar/Sidebar";
+import { Grid } from './components/Grid/Grid'
 
 export function App() {
   const [rows, setRows] = useState(3)
@@ -17,8 +18,8 @@ export function App() {
         onRowsChange={setRows}
         onColsChange={setCols}
       />
-      <main className="main">
-        <div style={{ padding: 16 }}>Grid</div>
+      <main className="App_main">
+        <Grid rows={rows} cols={cols} />
       </main>
     </div>
   )
