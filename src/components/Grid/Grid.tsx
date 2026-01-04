@@ -18,7 +18,6 @@ export function Grid({ rows, cols }: GridProps) {
       for (let c = 0; c < cols; c++) {
         const posKey = `${r}-${c}`
         let id = idMapRef.current.get(posKey)
-
         if (!id) {
           id = String(nextIdRef.current++)
           idMapRef.current.set(posKey, id)

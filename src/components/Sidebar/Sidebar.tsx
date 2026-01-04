@@ -44,9 +44,10 @@ export function Sidebar({
         </button>
       </div>
       <div id='sidebar-panel' className='Sidebar_panel' hidden={collapsed}>
-        <label className='Sidebar_field'>
+        <label className='Sidebar_field' htmlFor='rows-input'>
           <span className='Sidebar_label'>Rows</span>
           <input
+            id='rows-input'
             className='Sidebar_input'
             type='number'
             min={1}
@@ -55,9 +56,10 @@ export function Sidebar({
             onChange={(e) => handleRowsChange(e.target.value)}
           />
         </label>
-        <label className='Sidebar_field'>
+        <label className='Sidebar_field' htmlFor='cols-input'>
           <span className='Sidebar_label'>Columns</span>
           <input
+            id='cols-input'
             className='Sidebar_input'
             type='number'
             min={1}
