@@ -17,7 +17,6 @@ export function useResizeObserver<T extends HTMLElement>(
       })
     }
     measure()
-    // JSDOM / test env guard
     if (typeof ResizeObserver === 'undefined') return
     const observer = new ResizeObserver(() => measure())
     observer.observe(element)

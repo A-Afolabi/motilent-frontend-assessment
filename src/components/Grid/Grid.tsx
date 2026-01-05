@@ -8,7 +8,6 @@ type GridProps = {
 }
 
 export function Grid({ rows, cols }: GridProps) {
-  // Stable IDs per position
   const idMapRef = useRef<Map<string, string>>(new Map())
   const nextIdRef = useRef<number>(1)
 

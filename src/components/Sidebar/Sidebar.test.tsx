@@ -1,6 +1,5 @@
 import React from 'react'
 import { render, screen, fireEvent } from '@testing-library/react'
-import userEvent from '@testing-library/user-event'
 import { Sidebar } from './Sidebar'
 
 function SidebarHarness() {
@@ -41,19 +40,16 @@ describe('Sidebar', () => {
     const panel = document.getElementById('sidebar-panel')
     expect(panel).toBeTruthy()
 
-    // Start Expanded
     expect(toggle).toHaveAttribute('aria-expanded', 'true')
     expect(panel?.hasAttribute('hidden')).toBe(false)
 
     fireEvent.click(toggle)
 
-    // Collapse
     expect(toggle).toHaveAttribute('aria-expanded', 'false')
     expect(panel?.hasAttribute('hidden')).toBe(true)
 
     fireEvent.click(toggle)
 
-    // Expand
     expect(toggle).toHaveAttribute('aria-expanded', 'true')
     expect(panel?.hasAttribute('hidden')).toBe(false)
   })

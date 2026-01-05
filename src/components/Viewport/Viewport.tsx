@@ -12,7 +12,7 @@ export function Viewport({ id }: ViewportProps) {
 
   const sizeLabel = useMemo(() => {
     if (width === 0 && height === 0) return '- x -'
-    return `${width} x ${height}`
+    return `${width} × ${height}`
   }, [width, height])
 
   return (
